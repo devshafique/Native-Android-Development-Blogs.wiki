@@ -1,2 +1,3 @@
 Welcome to our Android development Wiki! We're thrilled to have you here and we hope you find the information in this Wiki to be valuable and helpful. In the footer of each page, you'll find a variety of important links that will help you navigate and use this Wiki to its fullest potential.
-Please feel free to explore the Wiki and let us know if you have any questions or suggestions. We're constantly updating and improving the Wiki, so be sure to check back often. And thank you for your interest in our Android development project!
+Please feel free to explore the Wiki and let us know if you have any questions or suggestions. We're constantly updating and improving the Wiki, so be sure to check back often. 
+### Thank you for your interest in our Android development project!
