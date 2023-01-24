@@ -170,6 +170,35 @@ In this example, we are using the CameraX library to work with the camera on an 
 
 ## Hilt: 
 This component is a dependency injection library that provides a standard way to manage dependencies in your app. It allows you to define and manage dependencies in a modular and testable way.
+```Kotlin
+import javax.inject.Inject
+import dagger.hilt.android.AndroidEntryPoint
+import dagger.hilt.android.scopes.ActivityScoped
+
+@AndroidEntryPoint
+class MyActivity: AppCompatActivity() {
+    @Inject lateinit var myRepository: MyRepository
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        myRepository.doSomething()
+    }
+}
+
+@ActivityScoped
+class MyRepository @Inject constructor() {
+    fun doSomething() {
+        // Perform some action
+    }
+}
+```
+In this example, we are using the Hilt library to manage dependencies in our app. We have an MyActivity and a MyRepository class. We use the @Inject annotation to indicate that the MyRepository class should be provided by Hilt and the @AndroidEntryPoint annotation to indicate that this class should be used as an entry point for Hilt's dependency injection.
+
+In the MyActivity class, we can directly inject the MyRepository class into the activity and use it. The @ActivityScoped annotation is used to scope the MyRepository class to the activity.
+
+In this way, Hilt provides a standard way to manage dependencies in your app, it allows you to define and manage dependencies in a modular and testable way.
+
+It is important to note that you need to include Hilt in your app gradle file and also configure it in your Application class before using it.
 
 ## Slices: 
 This component allows you to surface rich, dynamic, and interactive content from your app in the Google Search results. This can be used to surface relevant content from your app in Google Search results.
