@@ -12,6 +12,7 @@ One of the main advantages of cross-platform mobile application development is t
 
 However, one of the main disadvantages of cross-platform mobile application development is that the apps may not be able to take full advantage of the features and capabilities of the specific platform they are running on. Additionally, the performance of cross-platform apps may not be as good as native apps, and they may not look or feel as polished as native apps.
 
+
 ### Swift:
 Native mobile application development refers to the process of creating mobile apps that are specifically designed to run on a specific platform, such as iOS or Android. For example, here is an example of a simple "Hello World" app written in Swift for iOS:
 ```Swift
@@ -30,8 +31,8 @@ class ViewController: UIViewController {
         present(alertController, animated: true, completion: nil)
     }
 }
-
 ```
+
 ### Android:
 Android is a mobile operating system developed by Google that is used to create mobile apps for devices such as smartphones and tablets. Here is an example of a simple "Hello World" app written in Java for Android:
 ```Java
@@ -51,12 +52,11 @@ public class MainActivity extends Activity {
         setContentView(textView);
     }
 }
-
 ```
+
 
 ### React Native:
 Cross-platform mobile application development, on the other hand, is the process of creating mobile apps that can run on multiple platforms, such as iOS, Android, and Windows. Here is an example of a simple "Hello World" app written in React Native:
-
 ```React Native
 import React from 'react';
 import { View, Text, Button } from 'react-native';
@@ -76,8 +76,8 @@ export default class App extends React.Component {
     );
   }
 }
-
 ```
+
 
 ### Flutter:
 Flutter is a cross-platform mobile application development framework that can be used to create apps for both iOS and Android. Here is an example of a simple "Hello World" app written in Flutter:
@@ -104,8 +104,8 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
 ```
+
 
 ### Xamarin: 
 Xamarin is a cross-platform mobile application development framework that can be used to create apps for both iOS and Android using C#. Here is an example of a simple "Hello World" app written in Xamarin.Forms:
@@ -130,7 +130,6 @@ namespace HelloWorld
         }
     }
 }
-
 ```
 
 As we can see from this example, both native and cross-platform mobile application development have their own way of doing things. Native mobile application development requires developers to use specific programming languages and SDKs for each platform, while cross-platform mobile application development allows developers to use a single codebase and framework to create apps for multiple platforms.
