@@ -76,6 +76,7 @@ fun MyScreen() {
 In this example, we are using the Compose UI libraries to create a simple screen with a Surface containing a Text element. The MaterialTheme is used to provide Material design styling to the screen.
 
 **Here we would love to give explain about Jetpack Compose which is the part of Jetpack UI component:**
+
 Jetpack Compose is a modern, reactive, and declarative UI toolkit for Android. It allows developers to build beautiful, responsive, and interactive user interfaces using a simple and intuitive API. Compose is built on top of the existing Android framework and is fully compatible with existing Android apps.
 
 One of the main advantages of Compose is its ability to create UI elements in a declarative manner. Instead of specifying how the UI should look, developers specify what the UI should be. This makes the code more readable and maintainable, and also allows for better performance and flexibility.
