@@ -2,7 +2,7 @@ Jetpack is a collection of libraries and tools for Android app development provi
 
 The main goal of Jetpack is to make it easier for developers to build high-quality, modern apps that take full advantage of the latest Android features and technologies. The Jetpack libraries provide a set of pre-built, high-quality components that can be easily integrated into an app, as well as a set of tools and best practices for app development.
 
-Some of the main features of Jetpack include:
+**Some of the main features of Jetpack include:**
 ## Foundation: 
 This component includes a set of core libraries for Android app development, such as AppCompat, Android KTX, and Test. These libraries provide basic functionality such as support for different Android versions, extension functions for easier and more concise code, and testing tools.
 ```Kotlin
@@ -75,7 +75,7 @@ fun MyScreen() {
 ```
 In this example, we are using the Compose UI libraries to create a simple screen with a Surface containing a Text element. The MaterialTheme is used to provide Material design styling to the screen.
 
-Here we would love to give explain about Jetpack Compose which is the part of Jetpack UI component:
+**Here we would love to give explain about Jetpack Compose which is the part of Jetpack UI component:**
 Jetpack Compose is a modern, reactive, and declarative UI toolkit for Android. It allows developers to build beautiful, responsive, and interactive user interfaces using a simple and intuitive API. Compose is built on top of the existing Android framework and is fully compatible with existing Android apps.
 
 One of the main advantages of Compose is its ability to create UI elements in a declarative manner. Instead of specifying how the UI should look, developers specify what the UI should be. This makes the code more readable and maintainable, and also allows for better performance and flexibility.
