@@ -287,3 +287,5 @@ class MySliceProvider : SliceProvider() {
 }
 ```
 In this example, we are using the Slices feature to create a slice that displays a list of rows. 
+
+Jetpack components are built on top of the Android framework and are fully compatible with existing Android apps. They are updated regularly to take advantage of the latest Android features and technologies, and are designed to work well together, making it easy for developers to add advanced features to their apps.
