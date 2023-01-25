@@ -3,6 +3,7 @@ In Android, a fragment is a reusable section of an activity that can have its ow
 There are several different types of fragments in Android, each with their own specific use cases and functionality.
 
 # Static Fragments:
+Static fragments are a type of fragment in Android development that are not associated with a specific activity or UI element. They are typically used to represent a portion of an interface that will remain static and unchanged throughout the lifecycle of the app. They are useful for creating reusable UI elements, such as header or footer sections, that can be included in multiple activities or layouts. Static fragments are defined in XML layout files and can be added to an activity or other UI element using the <fragment> tag.
 
 These are fragments that are defined and added to an activity during the development of the application and are not expected to change during runtime. They can be added to an activity layout using XML.
 
