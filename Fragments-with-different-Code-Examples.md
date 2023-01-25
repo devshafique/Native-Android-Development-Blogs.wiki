@@ -1,0 +1,68 @@
+In Android, a fragment is a reusable section of an activity that can have its own user interface and lifecycle. Fragments can be used to represent different parts of an interface and can be combined with other fragments in a single activity to create a multi-pane UI. This allows for more modular and reusable code, as well as the ability to easily adapt the UI for different screen sizes and orientations.
+
+There are several different types of fragments in Android, each with their own specific use cases and functionality.
+
+# Static Fragments:
+
+These are fragments that are defined and added to an activity during the development of the application and are not expected to change during runtime. They can be added to an activity layout using XML.
+
+Here's an example of how to create and use a static fragment in Android:
+
+1. First, you need to create a new layout file for the fragment. In this example, the layout file is called fragment_example.xml and it contains a TextView:
+```XML
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello, this is a static fragment" />
+
+</LinearLayout>
+```
+
+2. Next, you need to create a new class for the fragment. In this example, the class is called ExampleFragment and it extends the Fragment class:
+```Java
+public class ExampleFragment extends Fragment {
+
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                             Bundle savedInstanceState) {
+        // Inflate the layout for this fragment
+        return inflater.inflate(R.layout.fragment_example, container, false);
+    }
+}
+```
+
+3. Now you can add the fragment to an activity layout using XML. In this example, the activity layout file is called activity_example.xml and it contains a FrameLayout where the fragment will be added:
+```XML
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+</FrameLayout>
+```
+
+4. Next, you need to add the fragment to the activity in the onCreate() method of the activity.
+```Java
+public class ExampleActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_example);
+
+        // Add the fragment to the activity
+        ExampleFragment exampleFragment = new ExampleFragment();
+        getSupportFragmentManager().beginTransaction()
+                .add(R.id.fragment_container, exampleFragment)
+                .commit();
+    }
+}
+```
+
+This is a basic example of how to create a static fragment in Android. You can also pass data or arguments to the fragment by creating a Bundle object, setting the data in the Bundle, and passing it to the fragment when it is added to the activity.
