@@ -66,3 +66,6 @@ public class ExampleActivity extends AppCompatActivity {
 ```
 
 This is a basic example of how to create a static fragment in Android. You can also pass data or arguments to the fragment by creating a Bundle object, setting the data in the Bundle, and passing it to the fragment when it is added to the activity.
+
+# Dynamic Fragments
+Dynamic fragments in Android are fragments that can be added, removed or replaced at runtime, allowing for more flexibility and dynamic changes in the user interface of an application. They are added to an activity using the FragmentManager and FragmentTransaction, which can be useful for creating multi-pane layouts on larger devices, and changing the interface based on user input or other conditions. They are in contrast to Static fragments that are defined and added during the development of the application and are not expected to change during runtime.
