@@ -60,3 +60,5 @@ There are several different types of fragments in Android, each with their own s
 **7. WebViewFragment:** This is a fragment that is used to display web content in the UI. It provides a built-in layout for displaying web content and can handle the logic for loading and displaying web pages.
 
 These are some examples of different types of fragments in android, but you can also create your custom fragment by extending the Fragment class. each fragment has its own use cases, and developers can choose the most appropriate one for their application based on the requirements and design.
+
+Overall, fragments provide a powerful and flexible way to design and develop Android applications, and they are an essential tool for creating a responsive and adaptable UI.
