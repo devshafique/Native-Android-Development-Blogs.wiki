@@ -29,6 +29,7 @@ To maintain the consistency and stability of the app, it's important to handle t
 
 
 **Different types of Activity:**
+
 In Android, there are several types of activities that can be used to create different types of user interfaces and handle different types of user interactions. Some of the most commonly used activity types include:
 
 Standard Activity: A standard activity is the most basic type of activity and is used to create a user interface that consists of a single screen. A standard activity can be used to display data, capture user input, or perform other tasks.
@@ -48,6 +49,7 @@ SingleTop Activity: A singleTop activity is used to create a user interface that
 There are several types of activities in Android that can be used to create different types of user interfaces and handle different types of user interactions. The most commonly used activity types include standard activity, fullscreen activity, dialog activity, tabbed activity, navigation activity, singleTask activity and singleTop activity.
 
 **XML and Activity Connection:**
+
 Android activity and XML is that the activity uses the XML layout file to define the user interface for the activity. The XML layout file contains a hierarchy of views, which represent the visual elements on the screen, such as buttons and text views. The activity uses this hierarchy of views to interact with the user interface and handle user interactions.
 
 When an activity is created, the system inflates the XML layout file and creates a corresponding View object. The View object represents the hierarchy of views that make up the layout. The activity can then use the View object to access and manipulate the views in the layout.
