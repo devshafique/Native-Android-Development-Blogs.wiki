@@ -63,7 +63,6 @@ private void buildNotificationWithAction() {
 }
 ```
 
-```Java
 ## Customizing the Notification Layout
 
 In addition to the basic elements, notifications can also be customized with different layout options, such as expanded and big text styles. To use these styles, create a NotificationCompat.Style object and pass it to the `setStyle` method on the NotificationCompat.Builder object.
