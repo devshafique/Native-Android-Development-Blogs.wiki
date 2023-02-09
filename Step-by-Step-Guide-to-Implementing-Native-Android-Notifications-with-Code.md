@@ -1,4 +1,7 @@
 # How to Build a Custom Notification in Android with Java
+
+Looking for a practical guide to native android notifications? Get hands-on experience with code examples. Read now for a successful implementation.
+
 Creating custom notifications in Android can enhance the user experience and add a personal touch to your app. Notifications can provide important information, updates, and reminders to users, even when the app is not actively in use. In this article, we will guide you through the steps to build a custom notification in Android using Java.
 
 ## Setting up the Notification Channel
