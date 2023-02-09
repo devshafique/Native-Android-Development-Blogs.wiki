@@ -60,3 +60,11 @@ public class NotificationHelper {
     }
 }
 ```
+
+In this code example, the NotificationHelper class provides a static method showNotification that takes in a Context, title, and message as parameters. The method first creates a NotificationManager object and checks the Android version to see if it is running on Android Oreo (API level 26) or higher. If the device is running on Android Oreo or higher, it creates a NotificationChannel object and sets its properties.
+
+Next, the method creates a NotificationCompat.Builder object and sets its properties, including the small icon, title, message, priority, and auto-cancel option. Finally, the method calls the notify method on the NotificationManager object, passing in the NOTIFICATION_ID and the builder.build() result as parameters.
+
+This is a basic example of how to create native Android notifications in an Android application. You can customize the notification further by setting additional properties, such as the sound, vibration pattern, and LED color, among others.
+
+In conclusion, native Android notifications are a powerful tool for keeping users engaged with the application and providing them with important updates and information. With the Android Notification API, it's easy to create custom notifications that meet the specific needs of your application.
